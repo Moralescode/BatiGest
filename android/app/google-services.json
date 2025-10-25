@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272654809013",
+    "project_id": "batigest-fbfb5",
+    "storage_bucket": "batigest-fbfb5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272654809013:android:0b403dc7262d56be564bfc",
+        "android_client_info": {
+          "package_name": "com.example.fluttertelegram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATCuImOkB1GWqEMdr6WqShqukDkkxmi-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
